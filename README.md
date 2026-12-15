@@ -13,7 +13,6 @@ As you begin to poke around you find clues to lead the way, but something feels 
 ** Audio
 * Sound (Creaking trees)
 
-
 * Clues needed
 * Lighting
 * Dark Fog in Treeline
@@ -23,8 +22,6 @@ As you begin to poke around you find clues to lead the way, but something feels 
 * Gravel road?
 * Easter Egg?
 * Add monster
-* Add music to Menu Scene
-* Add Loading Screen
 
   
 ### Bugs 
